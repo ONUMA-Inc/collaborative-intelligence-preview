@@ -25,3 +25,7 @@ Removed decorative network and homepage feed; Discovery retains the activity hub
 ## Preview navigation and external demonstrations
 
 All Home and brand links explicitly target the preview root; legacy publication navigation now points to Explore, not a retired homepage fragment. Legacy evidence and bilingual pages use the same navigation destinations as primary pages. BIMStorm and Become the Building are linked external resources, not new private content. Preview-root links must be rebased when deploying to production. Live browser verification pending.
+
+## Layout audit
+
+Shared spacing, type, card grids, adjacent panels, form controls and evidence diagrams adjusted. Prior Pages deployment 47982017817 succeeded; live site inaccessible from the testing environment. Browser cause of reported Home issue not verified. Visual QA pending.
