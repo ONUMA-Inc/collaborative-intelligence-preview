@@ -1,3 +1,7 @@
 # Living site preview
 
 Static GitHub Pages structure, no dependencies. Serve the branch locally over HTTP (for example python3 -m http.server 8000). Existing article pages and evidence remain unchanged. site-data.json drives featured questions, curated activity, pages and relationships. Only explicitly approved public content belongs in this repository, including branches. Never copy private drafts, email addresses of participants, tokens or private URLs. Contact is intentionally null pending approval of a public intake mailbox. The interest form only prepares local text. No automated registration, submission or publishing. Add approved event records with type event. No claim that event records exist yet. English interface; existing Japanese demonstration linked. Full translation pending. Manual carousel avoids distracting automatic motion. The private engine is unchanged. Review before merging to main.
+
+## Invited contribution page
+
+cloudbim-review.html uses only the existing public CB-001 v003 text. Email edit references identify v003 explicitly; general comments are manual only. Word requires a separately supplied authorized baseline; Google Docs participant access is disabled. No automatic admission, intake, storage or sending. The recipient comes from the private invitation. Current internal drafts remain private. Browser end-to-end test pending.
