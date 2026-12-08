@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "documents": [
+    {
+      "id": "CI-MAN-001",
+      "version": "v001",
+      "title": "Open Interoperability Begins With Us",
+      "reader": "manifesto.html",
+      "reviewStatus": "invited-pilot-preparation",
+      "paragraphIds": [
+        "M001",
+        "M002",
+        "M003",
+        "M004",
+        "M005",
+        "M006",
+        "M007",
+        "M008",
+        "M009",
+        "M010",
+        "M011",
+        "M012",
+        "M013",
+        "M014",
+        "M015",
+        "M016",
+        "M017",
+        "M018",
+        "M019",
+        "M020"
+      ]
+    },
+    {
+      "id": "CB-001",
+      "version": "v003",
+      "title": "Connecting building information across systems",
+      "reader": "cloudbim-review.html",
+      "reviewStatus": "synthetic-pilot",
+      "contributionPage": "cloudbim-contribute.html"
+    }
+  ]
+}
