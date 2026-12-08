@@ -9,3 +9,7 @@ cloudbim-review.html uses only the existing public CB-001 v003 text. Email edit 
 ## Progressive entry and reading (preview)
 
 index.html is the minimal welcome; discover.html retains the original activity hub. cloudbim-review.html is the clean public v003 reader with browser print/PDF; cloudbim-contribute.html reveals general-comment, paragraph-edit or document options only on selection. All four exact public baseline paragraphs preserved. Technical evidence remains on the original article. No participant access, storage, sending or publication policy change. Browser and print visual QA pending. Changes confined to preview repository.
+
+## Welcome visual refinement
+
+Preview homepage uses a full navigation bar, responsive two-column editorial hero, original inline network illustration and three entry cards. The illustration is conceptual, not a live graph or affiliation chart. No external assets or new publication content. Existing downstream pages and security remain unchanged. Visual browser QA pending.
