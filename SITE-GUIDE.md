@@ -13,3 +13,7 @@ index.html is the minimal welcome; discover.html retains the original activity h
 ## Welcome visual refinement
 
 Preview homepage uses a full navigation bar, responsive two-column editorial hero, original inline network illustration and three entry cards. The illustration is conceptual, not a live graph or affiliation chart. No external assets or new publication content. Existing downstream pages and security remain unchanged. Visual browser QA pending.
+
+## Welcome editorial scroll variation
+
+Compact conceptual network, clear opening actions, manually browsable featured question, three entry cards, data-driven public work selection and participation invitation. Reuses public records only; no activity metrics or unreleased papers. No changes to engine, other pages or production site. Browser visual QA pending.
