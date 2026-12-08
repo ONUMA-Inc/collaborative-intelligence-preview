@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "E-RE1-001",
+  "article": {
+    "id": "CB-001",
+    "version": "v003",
+    "paragraphId": "P002"
+  },
+  "sourceRepository": "C4SBF/cloudBIM",
+  "sourceCommit": "96bbbeca70eb8da9ec636059bc272d03534d5458",
+  "api": {
+    "path": "cloudbim-api/docs/RE-3_components.json",
+    "blobSha": "e21c593a87261617834d0b3a6406100d3591b94f",
+    "documentedBuildingId": 3546,
+    "documentedSpaceEndpointId": 339943,
+    "snapshotSpaceId": 349958
+  },
+  "rdf": {
+    "path": "sample-bim-semantic-model/semantic-model/building_3593_s223_20260625_194442.ttl",
+    "blobSha": "e12f734215074e2df3939fce56263c23a4750bf2"
+  },
+  "match": {
+    "ifcGuid": "185vMzHvP61ud3uvM9im6t",
+    "apiComponentId": 3210366,
+    "apiName": "OCC-01",
+    "rdfEntity": "http://onuma.com/schema#Component_177_3263108",
+    "rdfPhysicalLocation": "http://onuma.com/schema#Space_177_355571",
+    "rdfBuildingId": 3593,
+    "classification": "candidate correspondence by unique matching GUID; not owl:sameAs"
+  },
+  "rdfLabel": "MOS-1",
+  "rdfType": "http://data.ashrae.org/standard223#OccupancySensor",
+  "spaceLabel": "RE-3 - Dining Extra Small",
+  "observes": "http://onuma.com/bldg-3593#Property_Component_177_3263108_Occupant_Presence",
+  "limitations": [
+    "Different building and component identifiers across snapshots; endpoint documentation space ID differs from JSON response ID.",
+    "Live endpoint and live Semantic Bridge access not verified.",
+    "No writeback, inference, or production identity assertion."
+  ]
+}
