@@ -19,6 +19,38 @@
   ],
   "items": [
     {
+      "id": "bimstorm",
+      "type": "demonstration",
+      "title": "BIMStorm",
+      "summary": "Explore collaborative workshops, demonstrations and shared learning across the building lifecycle since 2007.",
+      "status": "External resource · workshops and demonstrations",
+      "link": "https://www.bimstorm.com/",
+      "organizations": [
+        "onuma"
+      ],
+      "related": [
+        "become-building",
+        "evidence",
+        "cloud"
+      ]
+    },
+    {
+      "id": "become-building",
+      "type": "demonstration",
+      "title": "Become the Building",
+      "summary": "The next evolution of BIMStorm: a collaborative environment for learning and experimentation around real building operations and missions.",
+      "status": "External resource · related initiative",
+      "link": "https://sites.google.com/onuma.com/becomethebuildingbimstorm/Become-the-Building-BIMStorm",
+      "organizations": [
+        "onuma"
+      ],
+      "related": [
+        "bimstorm",
+        "evidence",
+        "cloud"
+      ]
+    },
+    {
       "id": "cloud",
       "type": "initiative",
       "title": "CloudBIM",
@@ -135,7 +167,9 @@
     "semantic",
     "demo",
     "evidence",
-    "languages"
+    "languages",
+    "bimstorm",
+    "become-building"
   ],
   "contact": null
 }

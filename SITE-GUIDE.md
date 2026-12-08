@@ -21,3 +21,7 @@ Compact conceptual network, clear opening actions, manually browsable featured q
 ## Purpose-first welcome
 
 Removed decorative network and homepage feed; Discovery retains the activity hub. The opening explains what, why and benefits, then links to distinct Discover, Participate and Start a collaboration pages. Shared navigation across primary pages and reading/contribution views (print header remains hidden). Workspace requests remain manual; no automatic access, external repository connection or publication. Preview only. Browser visual QA pending.
+
+## Preview navigation and external demonstrations
+
+All Home and brand links explicitly target the preview root; legacy publication navigation now points to Explore, not a retired homepage fragment. Legacy evidence and bilingual pages use the same navigation destinations as primary pages. BIMStorm and Become the Building are linked external resources, not new private content. Preview-root links must be rebased when deploying to production. Live browser verification pending.
