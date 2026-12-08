@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "organizations": [
+    {
+      "id": "onuma",
+      "name": "ONUMA",
+      "role": "Host and sponsor"
+    },
+    {
+      "id": "c4sb",
+      "name": "Coalition for Smarter Buildings (C4SB)",
+      "role": "Community referenced in published work"
+    },
+    {
+      "id": "bsi",
+      "name": "buildingSMART USA",
+      "role": "Related standards community; no endorsement implied"
+    }
+  ],
+  "items": [
+    {
+      "id": "cloud",
+      "type": "initiative",
+      "title": "CloudBIM",
+      "summary": "Explore data-level federation and information continuity across building systems.",
+      "status": "Public demonstration",
+      "link": "articles/cloudbim-demonstration.html",
+      "organizations": [
+        "c4sb"
+      ],
+      "related": [
+        "semantic",
+        "evidence"
+      ]
+    },
+    {
+      "id": "semantic",
+      "type": "publication",
+      "title": "From openBIM to Living Semantic Buildings",
+      "summary": "A proposed standards review and collaboration for semantic readiness.",
+      "status": "Existing working paper · Version 3 · 9 November 2026",
+      "link": "https://docs.google.com/document/d/e/2PACX-1vR5FsJgljBt0XY_Ai9h5p2Q-Ytaqs7zjJIiOMGMqrUflnh0Y5G5blrrukx2X3WoJ8uMqXqOnh_NDYEZ/pub",
+      "organizations": [],
+      "related": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "demo",
+      "type": "publication",
+      "title": "CloudBIM: Connecting building information across systems",
+      "summary": "A synthetic editorial demonstration with paragraph-level references.",
+      "status": "Public demonstration · v003",
+      "link": "articles/cloudbim-demonstration.html",
+      "organizations": [
+        "c4sb"
+      ],
+      "related": [
+        "cloud",
+        "evidence"
+      ]
+    },
+    {
+      "id": "evidence",
+      "type": "demonstration",
+      "title": "One sensor, two information systems",
+      "summary": "Explore an RE1 occupancy sensor candidate correspondence across API and RDF snapshots.",
+      "status": "Read-only technical evidence",
+      "link": "articles/cloudbim-demonstration.html#E-RE1-001",
+      "organizations": [
+        "c4sb"
+      ],
+      "related": [
+        "cloud",
+        "demo"
+      ]
+    },
+    {
+      "id": "languages",
+      "type": "demonstration",
+      "title": "Knowledge across languages / 言語を越えて知識を共有する",
+      "summary": "A bilingual contribution-to-resolution demonstration.",
+      "status": "Public synthetic demonstration",
+      "link": "articles/multilingual-demonstration.html",
+      "organizations": [],
+      "related": [
+        "demo"
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "question",
+      "title": "Can building information outlast its software?",
+      "summary": "Explore persistent identifiers, interoperability and owner-controlled information.",
+      "status": "Question for discussion",
+      "link": "articles/cloudbim-demonstration.html#P003",
+      "organizations": [],
+      "related": [
+        "cloud",
+        "demo"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "question",
+      "title": "How do we connect meaning across systems?",
+      "summary": "Explore the relationship between building information and semantic models.",
+      "status": "Question for discussion",
+      "link": "articles/cloudbim-demonstration.html#P002",
+      "organizations": [],
+      "related": [
+        "cloud",
+        "evidence"
+      ]
+    },
+    {
+      "id": "dt",
+      "type": "initiative",
+      "title": "Digital Twins",
+      "summary": "Explore how digital representations can support durable knowledge and operational decisions.",
+      "status": "Topic for exploration; workspace not yet released",
+      "link": "get-involved.html?topic=Digital%20Twins",
+      "organizations": [],
+      "related": [
+        "cloud"
+      ]
+    }
+  ],
+  "featured": [
+    "q1",
+    "q2",
+    "evidence"
+  ],
+  "activity": [
+    "semantic",
+    "demo",
+    "evidence",
+    "languages"
+  ],
+  "contact": null
+}
