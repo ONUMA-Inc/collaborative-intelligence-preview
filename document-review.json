@@ -28,7 +28,11 @@
         "M018",
         "M019",
         "M020"
-      ]
+      ],
+      "inlineEmail": {
+        "format": "document",
+        "enabled": true
+      }
     },
     {
       "id": "CB-001",
@@ -36,7 +40,16 @@
       "title": "Connecting building information across systems",
       "reader": "cloudbim-review.html",
       "reviewStatus": "synthetic-pilot",
-      "contributionPage": "cloudbim-contribute.html"
+      "contributionPage": "cloudbim-contribute.html",
+      "paragraphIds": [
+        "P001",
+        "P002",
+        "P003"
+      ],
+      "inlineEmail": {
+        "format": "cloudbim-synthetic",
+        "enabled": true
+      }
     }
   ]
 }
