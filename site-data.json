@@ -24,7 +24,7 @@
       "title": "CloudBIM",
       "summary": "Explore data-level federation and information continuity across building systems.",
       "status": "Public demonstration",
-      "link": "articles/cloudbim-demonstration.html",
+      "link": "cloudbim-review.html",
       "organizations": [
         "c4sb"
       ],
@@ -51,7 +51,7 @@
       "title": "CloudBIM: Connecting building information across systems",
       "summary": "A synthetic editorial demonstration with paragraph-level references.",
       "status": "Public demonstration · v003",
-      "link": "articles/cloudbim-demonstration.html",
+      "link": "cloudbim-review.html",
       "organizations": [
         "c4sb"
       ],
@@ -93,7 +93,7 @@
       "title": "Can building information outlast its software?",
       "summary": "Explore persistent identifiers, interoperability and owner-controlled information.",
       "status": "Question for discussion",
-      "link": "articles/cloudbim-demonstration.html#P003",
+      "link": "cloudbim-review.html#P003",
       "organizations": [],
       "related": [
         "cloud",
@@ -106,7 +106,7 @@
       "title": "How do we connect meaning across systems?",
       "summary": "Explore the relationship between building information and semantic models.",
       "status": "Question for discussion",
-      "link": "articles/cloudbim-demonstration.html#P002",
+      "link": "cloudbim-review.html#P002",
       "organizations": [],
       "related": [
         "cloud",

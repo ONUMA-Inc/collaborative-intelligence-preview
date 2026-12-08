@@ -5,3 +5,7 @@ Static GitHub Pages structure, no dependencies. Serve the branch locally over HT
 ## Invited contribution page
 
 cloudbim-review.html uses only the existing public CB-001 v003 text. Email edit references identify v003 explicitly; general comments are manual only. Word requires a separately supplied authorized baseline; Google Docs participant access is disabled. No automatic admission, intake, storage or sending. The recipient comes from the private invitation. Current internal drafts remain private. Browser end-to-end test pending.
+
+## Progressive entry and reading (preview)
+
+index.html is the minimal welcome; discover.html retains the original activity hub. cloudbim-review.html is the clean public v003 reader with browser print/PDF; cloudbim-contribute.html reveals general-comment, paragraph-edit or document options only on selection. All four exact public baseline paragraphs preserved. Technical evidence remains on the original article. No participant access, storage, sending or publication policy change. Browser and print visual QA pending. Changes confined to preview repository.
