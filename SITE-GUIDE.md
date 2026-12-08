@@ -29,3 +29,7 @@ All Home and brand links explicitly target the preview root; legacy publication 
 ## Layout audit
 
 Shared spacing, type, card grids, adjacent panels, form controls and evidence diagrams adjusted. Prior Pages deployment 47982017817 succeeded; live site inaccessible from the testing environment. Browser cause of reported Home issue not verified. Visual QA pending.
+
+## Simplified pilot navigation and manifesto
+
+Five primary destinations: Home, Publications, What's happening, Why, Get involved. Secondary pages remain accessible through contextual links. Manifesto CI-MAN-001 v001 English is rendered from the exact source draft with all 20 paragraph anchors; public preview release as a review draft follows the coordinator's approval in chat. Source publication/adoption flags and live intake registration remain unchanged; no automated submissions, formal vote, permissions or invitation. Internal review documentation is not published. Browser visual QA pending.
