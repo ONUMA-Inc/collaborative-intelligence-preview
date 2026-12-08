@@ -17,3 +17,7 @@ Preview homepage uses a full navigation bar, responsive two-column editorial her
 ## Welcome editorial scroll variation
 
 Compact conceptual network, clear opening actions, manually browsable featured question, three entry cards, data-driven public work selection and participation invitation. Reuses public records only; no activity metrics or unreleased papers. No changes to engine, other pages or production site. Browser visual QA pending.
+
+## Purpose-first welcome
+
+Removed decorative network and homepage feed; Discovery retains the activity hub. The opening explains what, why and benefits, then links to distinct Discover, Participate and Start a collaboration pages. Shared navigation across primary pages and reading/contribution views (print header remains hidden). Workspace requests remain manual; no automatic access, external repository connection or publication. Preview only. Browser visual QA pending.
